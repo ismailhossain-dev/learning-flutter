@@ -1,5 +1,15 @@
+//------------New Function ------------
+
+addTwoFunction () {
+  var x = 10;
+  var y = 20;
+  print(x + y);
+}
+
+
 void main () {
   print("Hello world");
+  addTwoFunction();
   //print(myName);
   var decition = true; //boolean true , false
   // print(decition);
@@ -87,8 +97,15 @@ void main () {
 
   //------For In Loop------------
 
-  var AlphaList = ["A", "B", "C", "D", "E", "F"];
+  var AlphabetList = ["A", "B", "C", "D", "E", "F"];
 
+    //Find one Alphabetlist
+  // for (var oneAlphabet in AlphabetList){
+  //   print(oneAlphabet);
+  // };
 
 
 }
+
+
+
