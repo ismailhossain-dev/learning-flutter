@@ -47,6 +47,48 @@ void main () {
   var person2 = {"name":"sabbir", "age": 18, "city": "chittagong"};
 
     person2.addAll({"country": "Bangladesh", "BloodGroup": "A+"});
-  print(person2);
+    person.remove("city");
+    //print(person2);
+
+  //------------- Condition -------------
+    var marks = 0;
+  //   if(marks >= 79) {
+  //     print("result is a + ");
+  //   } else if (marks > 60) {
+  //     print("Result is A");
+  //   }
+
+    //----------Switch Condition----------------
+    switch(marks){
+      case 80:
+      print("Result is A+");
+      break;
+
+      case 70:
+        print("Result is A");
+        break;
+
+      case 60:
+        print("Result is A-");
+        break;
+
+        //if don't match any condition then use default case
+    default:
+      print("Not match any result");
+      break;
+    }
+
+    //-----Lop use for multiple same work ------------
+    //-----------For Lop-------------------
+    // for(var i = 0; i<1000; i++ ){
+    //   //repeat number
+    //   print("Hlw Sabbir");
+    // }
+
+  //------For In Loop------------
+
+  var AlphaList = ["A", "B", "C", "D", "E", "F"];
+
+
 
 }
